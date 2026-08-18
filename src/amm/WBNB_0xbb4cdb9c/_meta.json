@@ -1,0 +1,12 @@
+{
+  "ContractName": "WBNB",
+  "CompilerVersion": "v0.4.18+commit.9cf6e910",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "GNU GPLv3",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "Library": ""
+}

@@ -1,0 +1,12 @@
+{
+  "ContractName": "SABLEToken",
+  "CompilerVersion": "v0.6.11+commit.5ef660b1",
+  "OptimizationUsed": "1",
+  "Runs": "1",
+  "EVMVersion": "Default",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "000000000000000000000000fbc81aeb7e5c11d4a60a0690db9f36f93e25b16c00000000000000000000000023d253f1ab38a1ec8c05103232b4efafb6a1bdeb000000000000000000000000812ed55fefc21ef2834c02e42f5b371480c6c63600000000000000000000000000000000000000000052b7d2dcc80cd2e4000000",
+  "Library": ""
+}

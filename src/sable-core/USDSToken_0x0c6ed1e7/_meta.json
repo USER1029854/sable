@@ -1,0 +1,12 @@
+{
+  "ContractName": "USDSToken",
+  "CompilerVersion": "v0.6.11+commit.5ef660b1",
+  "OptimizationUsed": "1",
+  "Runs": "1",
+  "EVMVersion": "Default",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "000000000000000000000000ec035081376ce975ba9eaf28dfec7c7a4c483b85000000000000000000000000598913568093ab9f3d549236eb98388271073f18000000000000000000000000a49bec2146fbeea7314cdbe0fd222419b0c0602f",
+  "Library": ""
+}

@@ -1,0 +1,143 @@
+{
+  "block": 116600039,
+  "chain": 56,
+  "ownership": {
+    "ActivePool (TARGET)": {
+      "address": "0x0ccb12c9fb1e1252e60d29ac5c4fdc0640edd72c",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 874.4148480043644
+    },
+    "BorrowerOperations": {
+      "address": "0xa49bec2146fbeea7314cdbe0fd222419b0c0602f",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.0
+    },
+    "TroveManager": {
+      "address": "0xec035081376ce975ba9eaf28dfec7c7a4c483b85",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.0
+    },
+    "StabilityPool": {
+      "address": "0x598913568093ab9f3d549236eb98388271073f18",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 8.7196e-14
+    },
+    "DefaultPool": {
+      "address": "0x654ed83ab231550001fc1d2281b78fcd84121088",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.0
+    },
+    "USDSToken": {
+      "address": "0x0c6ed1e73ba73b8441868538e210ebd5dd240fa0",
+      "owner": null,
+      "bnb": 0.0
+    },
+    "SABLEToken": {
+      "address": "0x1ee098cbaf1f846d5df1993f7e2d10afb35a878d",
+      "owner": null,
+      "bnb": 0.0
+    },
+    "SystemState": {
+      "address": "0x698ad77e62679c8e6acfafea03547c38fc5ec0ad",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.0
+    },
+    "PriceFeed": {
+      "address": "0xa5220fd82c098b7f1c711e2f1c1d599ccfbcdcb3",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.009999999999999468
+    },
+    "SortedTroves": {
+      "address": "0x97c131c309a04bfa1aae82856d64b696b89dc87c",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.0
+    },
+    "TroveHelper": {
+      "address": "0xd1bf4d208028cbfe65c6b4d68c12e68f5f3d80f8",
+      "owner": "0x812ed55fefc21ef2834c02e42f5b371480c6c636",
+      "bnb": 0.0
+    },
+    "SableStakingV2": {
+      "address": "0xfbc81aeb7e5c11d4a60a0690db9f36f93e25b16c",
+      "owner": "0x0000000000000000000000000000000000000000",
+      "bnb": 0.30129065007564343
+    },
+    "CommunityIssuance": {
+      "address": "0x7fd517b06b898f1a6081e0891265516f83dc9c9e",
+      "owner": "0x57e56130b9ca6653f390239fd31f1cdff7f73dc9",
+      "bnb": 0.0
+    },
+    "SableRewarder": {
+      "address": "0x23d253f1ab38a1ec8c05103232b4efafb6a1bdeb",
+      "owner": "0x57e56130b9ca6653f390239fd31f1cdff7f73dc9",
+      "bnb": 0.0
+    },
+    "OracleRateCalculation": {
+      "address": "0x76dcd40843c1de96839bf83790257a36011e6632",
+      "owner": null,
+      "bnb": 0.0
+    }
+  },
+  "systemstate": {
+    "getMCR()": 1100000000000000000,
+    "getCCR()": 1500000000000000000,
+    "getMinNetDebt()": 90000000000000000000,
+    "getBorrowingFeeFloor()": 500000000000000,
+    "getRedemptionFeeFloor()": 500000000000000,
+    "getUSDSGasCompensation()": 10000000000000000000
+  },
+  "pricefeed": {
+    "owner": "0x0000000000000000000000000000000000000000",
+    "status": 0,
+    "lastGoodPrice": 698869481810000000000,
+    "priceAggregator": "0x0567f2323251f0aab15c8dfb1967e4e8a7d42aee",
+    "pyth": "0x4d7e825f80bdf85e913e0dd2a2d54927e9de1594",
+    "pythBNBFeedId": "0x2f95862b045670cd22bee3114c39763a4a08beeb663b145d283c31d7d1101c4f",
+    "age": 120,
+    "TIMEOUT": 14400,
+    "maxDiffBetweenOracles": 50000000000000000
+  },
+  "pools": {
+    "ActivePool": {
+      "raw_bnb": 874.4148480043644,
+      "getBNB": 874.4148480043644,
+      "USDSDebt": 92032.3336425725
+    },
+    "DefaultPool": {
+      "raw_bnb": 0.0,
+      "getBNB": 0.0,
+      "USDSDebt": 0.0
+    },
+    "StabilityPool": {
+      "raw_bnb": 8.7196e-14,
+      "getBNB": 8.7196e-14,
+      "totalUSDSDeposits": 6579.3637843261195
+    }
+  },
+  "tokens": {
+    "USDS": {
+      "totalSupply": 92032.3336425725,
+      "minters": {
+        "BorrowerOperations": "0xa49bec2146fbeea7314cdbe0fd222419b0c0602f",
+        "StabilityPool": "0x598913568093ab9f3d549236eb98388271073f18",
+        "TroveManager": "0xec035081376ce975ba9eaf28dfec7c7a4c483b85"
+      }
+    },
+    "SABLE": {
+      "totalSupply": 100000000.0
+    }
+  },
+  "multisig": {
+    "address": "0x57e56130b9ca6653f390239fd31f1cdff7f73dc9",
+    "threshold": 3,
+    "owners": [
+      "0x64638adb1e882678ec8f6f6aacae648828cc7893",
+      "0x6c110b761a9c93b3190c105282fbb491ce48caf3",
+      "0x535cb34dc5de10a16c32dbd336c61fe40cf8fb26",
+      "0x14ba0d857c496c03a8c8d5fcc6c92d30df804775",
+      "0x08b37669337af0484aaf9c58f240e50ee8d928ec"
+    ],
+    "singleton": "0x3e5c63644e683549055b9be8653de26e0b4cd36e"
+  },
+  "troveHelperOwnerEOA": "0x812ed55fefc21ef2834c02e42f5b371480c6c636"
+}

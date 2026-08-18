@@ -1,0 +1,12 @@
+{
+  "ContractName": "GnosisSafeProxy",
+  "CompilerVersion": "v0.5.17+commit.d19bba13",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "None",
+  "Proxy": "1",
+  "Implementation": "0x2bb001433cf04c1f7d71e3c40fed66b2b563065e",
+  "ConstructorArguments": "",
+  "Library": ""
+}

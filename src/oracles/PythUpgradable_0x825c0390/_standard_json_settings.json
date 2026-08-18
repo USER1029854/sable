@@ -1,0 +1,34 @@
+{
+  "remappings": [
+    "@ensdomains/=node_modules/@ensdomains/",
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@pythnetwork/=node_modules/@pythnetwork/",
+    "ds-test/=lib/forge-std/lib/ds-test/src/",
+    "forge-std/=lib/forge-std/src/",
+    "@nomad-xyz/=node_modules/@nomad-xyz/",
+    "hardhat/=node_modules/hardhat/"
+  ],
+  "optimizer": {
+    "enabled": true,
+    "runs": 200
+  },
+  "metadata": {
+    "useLiteralContent": false,
+    "bytecodeHash": "ipfs",
+    "appendCBOR": true
+  },
+  "outputSelection": {
+    "*": {
+      "*": [
+        "evm.bytecode",
+        "evm.deployedBytecode",
+        "devdoc",
+        "userdoc",
+        "metadata",
+        "abi"
+      ]
+    }
+  },
+  "evmVersion": "paris",
+  "viaIR": false
+}

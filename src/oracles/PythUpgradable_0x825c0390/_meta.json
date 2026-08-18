@@ -1,0 +1,12 @@
+{
+  "ContractName": "PythUpgradable",
+  "CompilerVersion": "v0.8.29+commit.ab55807c",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "paris",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "Library": ""
+}
