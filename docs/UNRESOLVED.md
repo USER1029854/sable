@@ -72,3 +72,16 @@ what goes wrong if it is wrong/compromised, and the on-chain evidence that bound
 - **Building blocks not doctored.** SafeMath (=OZ v3.3.0), Ownable/LiquityMath/BaseMath/LiquitySafeMath128/IERC20
   (=Liquity upstream) are byte-for-byte identical; CheckContract differs only in revert-string text; the
   PancakePair is byte-identical to canonical Pancake V2 pairs. See `state/INTEGRITY.md`.
+
+## 5. SystemState timelock — unverified authority-path contract (recovered)
+- **Address:** `0x638675b7c2e056917567571307c6f6a7d69a258a` (unverified on explorer).
+- **Found:** during the security-audit phase, as `SystemState.timeLock` (private storage slot 7) —
+  the authority for `setMCR/setCCR/setMinNetDebt/setBorrowingFeeFloor/setRedemptionFeeFloor/
+  setUSDSGasCompensation` after SystemState renounced ownership. The initial crawl followed
+  `owner()` getters only and did not reach it.
+- **Recovered:** decompilation + bytecode-constant scan + live role reads in
+  `recovered/SystemStateTimelock_0x638675b7/EVIDENCE.md`. It is a stock OZ TimelockController
+  (no hardcoded key; roles held by the Safe 3/5 + EOA `0x7b5225f3…`; `getMinDelay`=15 s).
+- **Open question:** the 15-second delay gives users almost no reaction window to a parameter
+  change, and whether the single proposer/executor EOA can act without the Safe depends on off-chain
+  key custody. Governance authority (legitimate power), not an unprivileged path.

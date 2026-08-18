@@ -1,4 +1,16 @@
-# Recovery of unverified contracts — not required
+# Recovery of unverified contracts
+
+> **Update (audit phase):** one unverified contract *was* found in the **authority path** and
+> recovered — the `SystemState` timelock `0x638675b7c2e056917567571307c6f6a7d69a258a`, reachable
+> only via `SystemState`'s private `timeLock` storage slot (not via any `owner()` getter, which is
+> why the initial trust-graph crawl — which followed `owner()` — did not surface it). It is
+> decompiled with constants extracted and behavior characterized in
+> `recovered/SystemStateTimelock_0x638675b7/`. It is a stock OpenZeppelin `TimelockController`
+> (governance), not part of the collateral drain path. The statement below still holds for the
+> **value/drain path** (ActivePool and the contracts that can move its BNB).
+
+## Original mapping note (value/drain path)
+
 
 **Result: there are zero unverified contracts in the resolved trust graph.** Every one of the 28
 contracts reachable from ActivePool (in either direction) is source-verified on the block explorer,
